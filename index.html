@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nie wieder verpasste Termine – Automatisches Buchungssystem</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'DM Sans', sans-serif; background: #0a0a0a; color: #f0ede6; }
+.hero { padding: 60px 40px 40px; border-bottom: 1px solid #222; }
+.badge { display: inline-block; background: #1a1a1a; border: 1px solid #333; color: #8a8a7a; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; padding: 6px 14px; border-radius: 20px; margin-bottom: 28px; }
+h1 { font-family: 'Bebas Neue', sans-serif; font-size: 72px; line-height: 0.95; margin: 0 0 24px; }
+h1 span { color: #c8a96e; }
+.sub { font-size: 16px; color: #888; line-height: 1.6; max-width: 480px; margin: 0 0 36px; }
+.btn { display: inline-block; background: #c8a96e; color: #0a0a0a; font-size: 14px; font-weight: 500; padding: 14px 32px; border-radius: 4px; text-decoration: none; margin-right: 12px; }
+.btn-ghost { display: inline-block; color: #888; font-size: 14px; padding: 14px 0; text-decoration: none; }
+.features { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1px; background: #1a1a1a; }
+.feat { background: #0a0a0a; padding: 32px 28px; }
+.feat-num { font-family: 'Bebas Neue', sans-serif; font-size: 48px; color: #c8a96e; line-height: 1; margin-bottom: 8px; }
+.feat-title { font-size: 14px; font-weight: 500; margin-bottom: 8px; }
+.feat-desc { font-size: 13px; color: #666; line-height: 1.6; }
+.pain { padding: 50px 40px; border-top: 1px solid #1a1a1a; }
+.pain h2 { font-family: 'Bebas Neue', sans-serif; font-size: 42px; margin-bottom: 28px; }
+ul.list { list-style: none; margin-bottom: 40px; }
+ul.list li { display: flex; align-items: flex-start; gap: 12px; padding: 14px 0; border-bottom: 1px solid #1a1a1a; font-size: 15px; color: #aaa; }
+.dot { width: 6px; height: 6px; border-radius: 50%; background: #c8a96e; margin-top: 8px; flex-shrink: 0; }
+.price { padding: 50px 40px; background: #111; border-top: 1px solid #1a1a1a; }
+.price-box { border: 1px solid #c8a96e; border-radius: 6px; padding: 36px; max-width: 420px; }
+.price-label { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #c8a96e; margin-bottom: 16px; }
+.price-amount { font-family: 'Bebas Neue', sans-serif; font-size: 64px; line-height: 1; }
+.price-sub { font-size: 13px; color: #666; margin-bottom: 28px; margin-top: 4px; }
+ul.pf { list-style: none; margin-bottom: 32px; }
+ul.pf li { font-size: 14px; color: #aaa; padding: 8px 0; border-bottom: 1px solid #1a1a1a; display: flex; gap: 10px; }
+ul.pf li::before { content: '✓'; color: #c8a96e; }
+.btn-full { display: block; background: #c8a96e; color: #0a0a0a; font-size: 14px; font-weight: 500; padding: 16px; border-radius: 4px; text-decoration: none; text-align: center; }
+footer { padding: 30px 40px; border-top: 1px solid #1a1a1a; display: flex; justify-content: space-between; align-items: center; }
+footer p { font-size: 13px; color: #444; }
+@media (max-width: 600px) { h1 { font-size: 52px; } .features { grid-template-columns: 1fr; } .hero, .pain, .price, footer { padding: 40px 24px; } }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="badge">Für Handwerker & lokale Betriebe</div>
+  <h1>Nie wieder<br><span>verpasste</span><br>Termine.</h1>
+  <p class="sub">Ihr Terminbuchungssystem läuft automatisch — Kunden buchen online, Bestätigungen gehen sofort raus, Erinnerungen laufen von alleine.</p>
+  <a class="btn" href="https://cal.com/shar-gmbh/termin" target="_blank">👉 Live Demo ansehen</a>
+  <a class="btn-ghost" href="https://cal.com/shar-gmbh/termin" target="_blank">Kostenloses Erstgespräch →</a>
+</div>
+
+<div class="features">
+  <div class="feat">
+    <div class="feat-num">24/7</div>
+    <div class="feat-title">Buchungen annehmen</div>
+    <div class="feat-desc">Kunden buchen online — auch nachts, am Wochenende, im Urlaub.</div>
+  </div>
+  <div class="feat">
+    <div class="feat-num">0</div>
+    <div class="feat-title">No-Shows</div>
+    <div class="feat-desc">Automatische Erinnerungen 24h vorher eliminieren Terminausfälle.</div>
+  </div>
+  <div class="feat">
+    <div class="feat-num">48h</div>
+    <div class="feat-title">Fertig eingerichtet</div>
+    <div class="feat-desc">Ihr System läuft in 48 Stunden — schlüsselfertig geliefert.</div>
+  </div>
+</div>
+
+<div class="pain">
+  <h2>Kennen Sie das?</h2>
+  <ul class="list">
+    <li><span class="dot"></span>Anfragen kommen rein, aber niemand antwortet schnell genug</li>
+    <li><span class="dot"></span>Kunden rufen an während Sie auf der Baustelle sind</li>
+    <li><span class="dot"></span>Termine werden vergessen oder doppelt gebucht</li>
+    <li><span class="dot"></span>No-Shows kosten Sie täglich bares Geld</li>
+    <li><span class="dot"></span>Abends noch E-Mails beantworten statt Feierabend</li>
+  </ul>
+</div>
+
+<div class="price">
+  <div class="price-box">
+    <div class="price-label">Einmaliges Setup</div>
+    <div class="price-amount">997€</div>
+    <div class="price-sub">+ 249€/Monat · kündbar monatlich</div>
+    <ul class="pf">
+      <li>Professionelle Buchungsseite</li>
+      <li>Automatische Bestätigungs-E-Mail</li>
+      <li>24h-Erinnerung vor jedem Termin</li>
+      <li>Google Kalender Integration</li>
+      <li>Fertig in 48 Stunden</li>
+    </ul>
+    <a class="btn-full" href="https://cal.com/shar-gmbh/termin" target="_blank">Jetzt starten →</a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Stahel Stanislav · Automatisierung für lokale Betriebe</p>
+  <p>Wien, Österreich</p>
+</footer>
+
+</body>
+</html>
